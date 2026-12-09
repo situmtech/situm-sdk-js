@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## 0.26.1 (2026-12-10)
+
+### Added
+
+- Typed the `Organization` interface to include feature flag information.
+- Typed the `Building` interface to include the organization id.
+
+### Fixed
+
+- Fixed camel case formatting to correctly handle `SCREAMING_SNAKE_CASE` naming conventions.
+
 ## 0.26.0 (2026-08-18)
 
 ### Added
