@@ -63,7 +63,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "axios": "^1.13.5"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.2.4",

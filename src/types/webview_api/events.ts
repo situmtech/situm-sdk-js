@@ -11,6 +11,7 @@ export enum PosMessageErrorCodes {
 export interface PostMessageErrorPayload {
   code: PosMessageErrorCodes;
   message: string;
+  // biome-ignore lint/suspicious/noExplicitAny: public payload; narrowing it would break consumers that read it
   errors?: any;
 }
 
@@ -110,9 +111,11 @@ export interface _ViewerEventPayloads {
   [ViewerEventType.LOCATION_EXTERNAL_ADD]: ExternalLocation;
 
   // navigation
-  [ViewerEventType.VIEWER_NAVIGATION_STARTED]: any; // TODO: type too complex to migrate right now
+  // biome-ignore lint/suspicious/noExplicitAny: TODO type too complex to migrate right now
+  [ViewerEventType.VIEWER_NAVIGATION_STARTED]: any;
   [ViewerEventType.VIEWER_NAVIGATION_UPDATED]: NativeNavigationUpdateTypes;
-  [ViewerEventType.VIEWER_NAVIGATION_STOPPED]: any; // TODO: type too complex to migrate right now
+  // biome-ignore lint/suspicious/noExplicitAny: TODO type too complex to migrate right now
+  [ViewerEventType.VIEWER_NAVIGATION_STOPPED]: any;
 
   // AR
   [ViewerEventType.AR_START]: undefined;
