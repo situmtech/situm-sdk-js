@@ -136,5 +136,12 @@
       "**/*.spec.js"
     ]
   },
+  "resolutions": {
+    "cross-spawn@npm:^6.0.5": "^6.0.8",
+    "cross-spawn@npm:^7.0.0": "^7.1.1",
+    "cross-spawn@npm:^7.0.3": "^7.1.1",
+    "cross-spawn@npm:^7.0.6": "^7.1.1",
+    "follow-redirects": "^1.16.2"
+  },
   "packageManager": "yarn@4.10.2"
 }
