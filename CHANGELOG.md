@@ -4,9 +4,14 @@ All notable changes to this project will be documented in this file. See [standa
 
 ## 0.26.2 (2026-12-10)
 
+### Added
+
+- GitHub Actions workflow that runs lint, spelling, unit tests and build on every pull request.
+
 ### Changed
 
 - `setUserLocation` and the `location.update` viewer action now share the `LocationUpdatePayload` type instead of an untyped payload. Same fields as before.
+- Development Node version bumped from 20 to 22 LTS (`.tool-versions`). Node 20 reached end of life on 2026-04-30. Supported runtimes for consumers (`engines`) are unchanged.
 
 ### Security
 
