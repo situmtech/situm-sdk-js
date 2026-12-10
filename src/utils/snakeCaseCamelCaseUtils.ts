@@ -34,10 +34,13 @@ function transformKeys(object, keyTransformation) {
   return n;
 }
 
+const isScreamingSnake = (key: string) => /^[A-Z0-9]+(_[A-Z0-9]+)*$/.test(key);
+
 export const toCamel = (key: string): string =>
-  key.toLowerCase().replace(/([-_][a-z])/gi, ($1) => {
-    return $1.toUpperCase().replace("-", "").replace("_", "");
-  });
+  (isScreamingSnake(key) ? key.toLowerCase() : key).replace(
+    /([-_][a-z])/gi,
+    ($1) => $1.toUpperCase().replace("-", "").replace("_", ""),
+  );
 
 export const toSnake = (key: string): string =>
   key.replace(/[A-Z]/g, (letter) => `_${letter.toLowerCase()}`);
