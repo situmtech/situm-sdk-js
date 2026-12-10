@@ -63,7 +63,7 @@
     "node": ">=18"
   },
   "dependencies": {
-    "axios": "^1.13.5"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.2.4",
@@ -135,13 +135,6 @@
     "exclude": [
       "**/*.spec.js"
     ]
-  },
-  "resolutions": {
-    "cross-spawn@npm:^6.0.5": "^6.0.8",
-    "cross-spawn@npm:^7.0.0": "^7.1.1",
-    "cross-spawn@npm:^7.0.3": "^7.1.1",
-    "cross-spawn@npm:^7.0.6": "^7.1.1",
-    "follow-redirects": "^1.16.2"
   },
   "packageManager": "yarn@4.10.2"
 }
