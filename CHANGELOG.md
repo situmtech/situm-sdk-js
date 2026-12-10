@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## 0.26.2 (2026-12-10)
+
+### Changed
+
+- `setUserLocation` and the `location.update` viewer action now share the `LocationUpdatePayload` type instead of an untyped payload. Same fields as before.
+
+### Security
+
+- Bumped transitive dependencies flagged by Trivy: `cross-spawn` to 6.0.10 / 7.1.2 (CVE-2026-137199, CVE-2026-137197, CVE-2026-137198) and `follow-redirects` to 1.16.3 (CVE-2026-111755, CVE-2026-111756, CVE-2026-116689).
+
 ## 0.26.1 (2026-12-10)
 
 ### Added
