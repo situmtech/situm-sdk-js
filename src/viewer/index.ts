@@ -339,17 +339,9 @@ export class Viewer {
    *   - hasBearing: A boolean indicating whether the user's location has a bearing or not. Optional.
    *     but required to see the arrow.
    */
-  async setUserLocation(options: {
-    x: number;
-    y: number;
-    latitude: number;
-    longitude: number;
-    floorIdentifier: number;
-    buildingIdentifier: number;
-    accuracy: number; // optional
-    bearing: { radians: number }; // optional
-    hasBearing: boolean; // optional but required to see the arrow
-  }) {
+  async setUserLocation(
+    options: ViewerActionParams[ViewerActionType.LOCATION_UPDATE],
+  ) {
     this.sendDataToViewer(ViewerActionType.LOCATION_UPDATE, options);
   }
 

@@ -13,6 +13,17 @@ type OnNavigationStartRequestedPayloadToPoint = {
   floorIdentifier: string;
   navigationName?: string;
 };
+interface LocationUpdatePayload {
+  x: number;
+  y: number;
+  latitude: number;
+  longitude: number;
+  floorIdentifier: number;
+  buildingIdentifier: number;
+  accuracy: number;
+  bearing: { radians: number };
+  hasBearing: boolean;
+}
 interface NavigateToPoi {
   navigationTo: Poi["id"];
   type?: RouteType;
@@ -200,7 +211,7 @@ export type _ViewerActionParams = {
   [ViewerActionType.SELECT_FLIGHT]: { flightId: string };
 
   // location
-  [ViewerActionType.LOCATION_UPDATE]: any; // TODO can be a location object with either SDK or Viewer format
+  [ViewerActionType.LOCATION_UPDATE]: LocationUpdatePayload;
   [ViewerActionType.LOCATION_UPDATE_STATUS]: { status: string }; // TODO add proper typing
 
   // UI
